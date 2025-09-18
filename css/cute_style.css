@@ -1,0 +1,108 @@
+.cute{
+	background-color:#eaedf2;
+	height:800px;
+}
+.cute1 h1{
+	padding-top:15%;
+	padding-left:30%;
+	font-size:600%;
+	text-transform:capitalize;
+}
+.pic{
+	margin-top:5%;
+}
+.pic11{
+	margin-left:5%;
+}
+.pic1 img{
+	width:60%;
+	padding-top:15%;
+}
+.pic22{
+	margin-left:-5%;
+}
+.pic5 img{
+	width:108%;
+	margin-left:6%;
+}
+.pic7 img{
+	width:110%;
+}
+.pic8 img{
+	width:95%;
+}
+.pic9 img{
+	width:117%;
+	margin-left:5%;
+}
+.pic10 img{
+	width:136%;
+	margin-left:55%;
+}
+.pic33{
+	margin-left:-6%;
+}
+.pic12 img{
+	width:123%;
+}
+.pic13 img{
+	width:107%;
+}
+img:hover{
+	filter: grayscale(100%);
+}
+.btn{
+	font-size:250%;
+	color:black;
+}
+@media(max-width:425px){
+	.pic1 img{
+	          margin-top:150%;
+			  width:150%;
+			  margin-left:-45%;
+		}
+		.cute h1{
+	          font-size:400%;
+		}
+		.cute{
+	       height:600px;
+		}
+		.col-3{
+			width:100% !important;
+		}
+		.col-5{
+			width:100% !important;
+		}
+		.col-4{
+			width:100% !important;
+		}
+		.pic4 img{
+			margin-left:50%;
+		}
+		.pic5 img{
+			margin-left:-.2%;
+		}
+		.pic6 img{
+			margin-left:4%;
+		}
+		.pic8 img{
+			margin-left:8%;
+		}
+		.pic9 img{
+			margin-left:-3%;
+		}
+		.pic10 img{
+			width:800%;
+			margin-left:60px;
+		}
+		.pic01 img{
+			margin-left:40%;
+		}
+		.pic12 img{
+			margin-left:-4%;
+		}
+		.pic13 img{
+			margin-left:4%;
+		}
+
+}
